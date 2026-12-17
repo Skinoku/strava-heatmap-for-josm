@@ -13,7 +13,7 @@ Two pieces work together:
 ```
  Browser (logged in to Strava)                       JOSM
  ┌──────────────────────────┐   cookies changed   ┌──────────────────────────┐
- │ strava.com/maps/global-  │ ──────────────────▶ │ Remote Control :8111     │
+ │ strava.com/maps/global-  │ ─────────────────▶ │ Remote Control :8111     │
  │ heatmap sets CloudFront  │   GET /strava_      │  └ strava_cookies handler│
  │ cookies; the extension   │   cookies?...       │ Strava heatmap layer     │
  │ notices                  │                     │  └ Cookie header updated │
