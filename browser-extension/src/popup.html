@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Strava Heatmap for JOSM</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Strava Heatmap for JOSM</h1>
+
+  <div id="permission" class="card warn" hidden>
+    <p>Allow the extension to read your Strava heatmap login and talk to JOSM on this computer.</p>
+    <button id="grant">Allow access</button>
+  </div>
+
+  <div class="row"><span class="dot" id="strava-dot"></span><div><b>Strava</b><div id="strava-text" class="sub"></div></div></div>
+  <div class="row"><span class="dot" id="josm-dot"></span><div><b>JOSM</b><div id="josm-text" class="sub"></div></div></div>
+
+  <div class="buttons">
+    <button id="open">Open Strava heatmap</button>
+    <button id="send">Send to JOSM now</button>
+  </div>
+
+  <p class="note">Only the heatmap cookies are sent, and only to JOSM on this computer (127.0.0.1).
+    Strava allows tracing from the heatmap into OpenStreetMap only.</p>
+  <script src="popup.js"></script>
+</body>
+</html>

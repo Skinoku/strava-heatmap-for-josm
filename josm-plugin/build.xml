@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Standalone build for the strava-heatmap JOSM plugin.
+    ant            compile and package dist/strava-heatmap.jar
+    ant install    also copy the jar into the local JOSM plugins folder
+  Needs lib/josm-tested.jar at the repository root (ant fetch-josm downloads it).
+-->
+<project name="strava-heatmap" default="dist" basedir=".">
+    <property name="plugin.version" value="0.1.0"/>
+    <property name="plugin.main.version" value="19700"/>
+    <property name="josm.jar" location="../lib/josm-tested.jar"/>
+    <property name="build.dir" location="build"/>
+    <property name="dist.dir" location="dist"/>
+    <property name="plugin.jar" location="${dist.dir}/${ant.project.name}.jar"/>
+    <property name="josm.plugins.dir" location="${user.home}/.local/share/JOSM/plugins"/>
+
+    <target name="fetch-josm" unless="josm.present">
+        <mkdir dir="../lib"/>
+        <get src="https://josm.openstreetmap.de/josm-tested.jar" dest="${josm.jar}" usetimestamp="true"/>
+    </target>
+
+    <target name="check-josm">
+        <available file="${josm.jar}" property="josm.present"/>
+    </target>
+
+    <target name="compile" depends="check-josm,fetch-josm">
+        <mkdir dir="${build.dir}"/>
+        <javac srcdir="src" destdir="${build.dir}" release="17" encoding="UTF-8"
+               includeantruntime="false" debug="true">
+            <classpath><pathelement location="${josm.jar}"/></classpath>
+            <compilerarg value="-Xlint:all"/>
+            <compilerarg value="-Xlint:-serial"/>
+        </javac>
+    </target>
+
+    <target name="dist" depends="compile">
+        <mkdir dir="${dist.dir}"/>
+        <jar destfile="${plugin.jar}" basedir="${build.dir}" excludes="test/**">
+            <fileset dir=".." includes="LICENSE"/>
+            <manifest>
+                <attribute name="Plugin-Class" value="org.openstreetmap.josm.plugins.stravaheatmap.StravaHeatmapPlugin"/>
+                <attribute name="Plugin-Description" value="Strava global heatmap as imagery, with the login sent automatically by a browser extension. No more copying cookies by hand."/>
+                <attribute name="Plugin-Version" value="${plugin.version}"/>
+                <attribute name="Plugin-Mainversion" value="${plugin.main.version}"/>
+                <attribute name="Plugin-Minimum-Java-Version" value="17"/>
+                <attribute name="Plugin-Canloadatruntime" value="true"/>
+                <attribute name="Plugin-Link" value="https://github.com/Skinoku/strava-heatmap-for-josm"/>
+                <attribute name="Author" value="strava-heatmap plugin authors"/>
+            </manifest>
+        </jar>
+    </target>
+
+    <target name="test" depends="compile">
+        <mkdir dir="${build.dir}/test"/>
+        <javac srcdir="test" destdir="${build.dir}/test" release="17" encoding="UTF-8" includeantruntime="false">
+            <classpath><pathelement location="${josm.jar}"/><pathelement location="${build.dir}"/></classpath>
+        </javac>
+        <java classname="org.openstreetmap.josm.plugins.stravaheatmap.StravaCookiesTest" fork="true" failonerror="true">
+            <classpath>
+                <pathelement location="${josm.jar}"/>
+                <pathelement location="${build.dir}"/>
+                <pathelement location="${build.dir}/test"/>
+            </classpath>
+        </java>
+    </target>
+
+    <target name="install" depends="dist">
+        <mkdir dir="${josm.plugins.dir}"/>
+        <copy file="${plugin.jar}" todir="${josm.plugins.dir}" overwrite="true"/>
+        <echo>Installed to ${josm.plugins.dir}. Enable "strava-heatmap" in JOSM Preferences, Plugins.</echo>
+    </target>
+
+    <target name="clean">
+        <delete dir="${build.dir}"/>
+        <delete dir="${dist.dir}"/>
+    </target>
+</project>

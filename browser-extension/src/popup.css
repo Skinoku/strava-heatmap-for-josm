@@ -1,0 +1,15 @@
+:root { color-scheme: light dark; --ok: #2e9e44; --bad: #d33; --idle: #999; }
+body { font: 13px/1.4 system-ui, sans-serif; width: 320px; margin: 12px; }
+h1 { font-size: 15px; margin: 0 0 10px; color: #fc4c02; }
+.row { display: flex; gap: 10px; align-items: flex-start; margin: 8px 0; }
+.dot { flex: none; width: 10px; height: 10px; border-radius: 50%; margin-top: 4px; background: var(--idle); }
+.dot.ok { background: var(--ok); }
+.dot.bad { background: var(--bad); }
+.sub { color: GrayText; }
+.card { padding: 8px 10px; border-radius: 6px; margin-bottom: 10px; }
+.card.warn { background: rgba(252, 76, 2, .12); }
+.card p { margin: 0 0 6px; }
+.buttons { display: flex; gap: 8px; margin: 12px 0 8px; }
+button { flex: 1; padding: 6px 8px; border-radius: 6px; border: 1px solid #ccc; background: ButtonFace; cursor: pointer; font: inherit; }
+button#open, button#grant { background: #fc4c02; color: #fff; border-color: #fc4c02; }
+.note { font-size: 11px; color: GrayText; margin: 4px 0 0; }

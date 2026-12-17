@@ -1,0 +1,4 @@
+lib/
+josm-plugin/build/
+josm-plugin/dist/
+browser-extension/dist/
