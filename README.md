@@ -31,7 +31,15 @@ Two pieces work together:
    - Linux: `~/.local/share/JOSM/plugins/`
    - Windows: `%APPDATA%\JOSM\plugins\`
    - macOS: `~/Library/JOSM/plugins/`
-3. Restart JOSM, open *Preferences → Plugins*, tick **strava-heatmap**, and restart JOSM again.
+3. **Restart JOSM.** JOSM only notices a new plugin file when it starts.
+4. Open *Preferences → Plugins*, type `strava` in the search box, tick **strava-heatmap**, and click *OK*.
+
+   <img src="docs/images/josm-preferences-plugins.png" width="560" alt="JOSM Preferences, Plugins tab, filtered on strava, with strava-heatmap ticked">
+5. **Restart JOSM again.**
+
+> [!IMPORTANT]
+> **Restart JOSM twice**: once after copying the file (so JOSM sees it), and once after ticking it in
+> *Preferences → Plugins* (so JOSM loads it). If *Imagery → Strava heatmap* is missing, you skipped a restart.
 
 **2. Browser extension**
 - **Firefox**: download the `.xpi` file and open it in Firefox (or drag it onto the window), then confirm.
@@ -39,13 +47,24 @@ Two pieces work together:
   turn on *Developer mode*, click *Load unpacked*, and choose the unzipped folder. Keep the folder: Chrome
   loads the extension from there.
 
+After installing, click the extension's icon in the browser toolbar (on Chrome, pin it from the puzzle-piece
+menu first). Its window shows whether the Strava login and JOSM are both working:
+
+| All working | JOSM not running, or Remote Control off |
+|---|---|
+| <img src="docs/images/extension-connected.png" width="340" alt="Extension window: Strava logged in, login delivered to JOSM, both dots green"> | <img src="docs/images/extension-josm-not-found.png" width="340" alt="Extension window: Strava logged in, JOSM not found, red dot"> |
+
 **3. Connect them**
 
 In JOSM open *Imagery → Strava heatmap → Setup and status…* and follow the steps:
 - enable Remote Control (one button),
 - open the Strava heatmap in your browser and log in.
 
+<img src="docs/images/josm-setup-dialog.png" width="640" alt="Strava heatmap setup window in JOSM: enable Remote Control, install the extension, open the Strava heatmap">
+
 The dialog turns green when the login arrives. Then pick *Imagery → Strava heatmap → Add heatmap: …*.
+
+<img src="docs/images/josm-imagery-menu.png" width="640" alt="JOSM Imagery menu, Strava heatmap submenu with Add heatmap entries, Colour, Refresh Strava login and Setup and status">
 
 The login lasts about a day. When it expires JOSM shows a notice with an **Open Strava heatmap** button.
 Click it; if you are still logged in to Strava, the new login reaches JOSM by itself.
