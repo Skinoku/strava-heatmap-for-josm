@@ -3,7 +3,7 @@
   "name": "__MSG_extName__",
   "default_locale": "en",
   "homepage_url": "https://github.com/Skinoku/strava-heatmap-for-josm",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "__MSG_extDescription__",
   "permissions": ["cookies", "storage", "alarms"],
   "host_permissions": ["https://*.strava.com/*", "http://127.0.0.1/*"],

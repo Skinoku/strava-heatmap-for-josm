@@ -7,7 +7,7 @@
   Needs lib/josm-tested.jar at the repository root (ant fetch-josm downloads it).
 -->
 <project name="strava-heatmap" default="dist" basedir=".">
-    <property name="plugin.version" value="0.1.0"/>
+    <property name="plugin.version" value="0.2.0"/>
     <property name="plugin.main.version" value="19700"/>
     <property name="josm.jar" location="../lib/josm-tested.jar"/>
     <property name="build.dir" location="build"/>
