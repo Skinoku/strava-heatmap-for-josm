@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Strava Heatmap for JOSM"
+  },
+  "extDescription": {
+    "message": "Envoie automatiquement votre connexion à la carte de chaleur Strava au greffon JOSM strava-heatmap. Fini la copie des cookies."
+  },
+  "permissionText": {
+    "message": "Autorisez l’extension à lire votre connexion à la carte de chaleur Strava et à communiquer avec JOSM sur cet ordinateur."
+  },
+  "grant": {
+    "message": "Autoriser l’accès"
+  },
+  "open": {
+    "message": "Ouvrir la carte de chaleur Strava"
+  },
+  "send": {
+    "message": "Envoyer à JOSM maintenant"
+  },
+  "note": {
+    "message": "Seuls les cookies de la carte de chaleur sont envoyés, et uniquement à JOSM sur cet ordinateur (127.0.0.1). Strava autorise le traçage depuis la carte de chaleur uniquement vers OpenStreetMap."
+  },
+  "josmOk": {
+    "message": "Connexion transmise. Dans JOSM, ajoutez la carte de chaleur depuis le menu Imagerie, Carte de chaleur Strava."
+  },
+  "josmUnreachable": {
+    "message": "JOSM introuvable. Lancez JOSM et activez Préférences, Contrôle à distance. L’extension réessaie chaque minute."
+  },
+  "josmNoPlugin": {
+    "message": "JOSM fonctionne mais le greffon strava-heatmap est absent. Installez-le dans Préférences, Greffons."
+  },
+  "josmForbidden": {
+    "message": "JOSM a refusé. Dans Préférences, Contrôle à distance, autorisez « Recevoir les cookies de la carte de chaleur Strava depuis l’extension du navigateur »."
+  },
+  "josmError": {
+    "message": "JOSM a renvoyé une erreur."
+  },
+  "waiting": {
+    "message": "En attente."
+  },
+  "loggedInUntil": {
+    "message": "Connecté. Valide jusqu’au $1"
+  },
+  "loggedIn": {
+    "message": "Connecté."
+  },
+  "loginExpired": {
+    "message": "Connexion expirée. Ouvrez la carte de chaleur Strava pour la renouveler."
+  },
+  "notLoggedIn": {
+    "message": "Non connecté. Ouvrez la carte de chaleur Strava et connectez-vous."
+  },
+  "checking": {
+    "message": "Vérification."
+  },
+  "needsAccess": {
+    "message": "Accès nécessaire, voir ci-dessus."
+  },
+  "waitingLogin": {
+    "message": "En attente d’une connexion Strava."
+  }
+}

@@ -2,6 +2,7 @@
 package org.openstreetmap.josm.plugins.stravaheatmap;
 
 import static org.openstreetmap.josm.tools.I18n.tr;
+import static org.openstreetmap.josm.tools.I18n.trc;
 
 import java.awt.GridBagLayout;
 import java.time.Instant;
@@ -66,8 +67,8 @@ final class SetupDialog {
 
         Runnable refresh = () -> {
             boolean rc = RemoteControl.PROP_REMOTECONTROL_ENABLED.get();
-            rcStatus.setText(rc ? "<html><font color='green'>✔ " + tr("Enabled") + "</font></html>"
-                    : "<html><font color='red'>✘ " + tr("Disabled") + "</font></html>");
+            rcStatus.setText(rc ? "<html><font color='green'>✔ " + trc("strava remote control", "Enabled") + "</font></html>"
+                    : "<html><font color='red'>✘ " + trc("strava remote control", "Disabled") + "</font></html>");
             enableRc.setVisible(!rc);
             loginStatus.setText(loginText(StravaHeatmapPlugin.lastCheckStatus()));
         };
@@ -111,7 +112,7 @@ final class SetupDialog {
         } else if (refused) {
             sb.append(tr("refused by Strava (HTTP {0}), open the Strava heatmap in your browser", lastCheckStatus));
         } else {
-            sb.append(tr("received"));
+            sb.append(trc("strava login", "received"));
         }
         sb.append("</font><br>").append(tr("Received: {0}", TIME.format(received)));
         if (exp != null) sb.append("<br>").append(tr("Valid until: {0}", TIME.format(exp)));

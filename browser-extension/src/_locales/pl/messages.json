@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Strava Heatmap for JOSM"
+  },
+  "extDescription": {
+    "message": "Automatycznie przesyła logowanie do mapy cieplnej Strava do wtyczki JOSM strava-heatmap. Koniec z kopiowaniem ciasteczek."
+  },
+  "permissionText": {
+    "message": "Pozwól rozszerzeniu odczytać logowanie do mapy cieplnej Strava i komunikować się z JOSM na tym komputerze."
+  },
+  "grant": {
+    "message": "Zezwól na dostęp"
+  },
+  "open": {
+    "message": "Otwórz mapę cieplną Strava"
+  },
+  "send": {
+    "message": "Wyślij teraz do JOSM"
+  },
+  "note": {
+    "message": "Wysyłane są tylko ciasteczka mapy cieplnej i tylko do JOSM na tym komputerze (127.0.0.1). Strava pozwala na obrysowywanie z mapy cieplnej wyłącznie do OpenStreetMap."
+  },
+  "josmOk": {
+    "message": "Logowanie przekazane. W JOSM dodaj mapę cieplną z menu Podkład, Mapa cieplna Strava."
+  },
+  "josmUnreachable": {
+    "message": "Nie znaleziono JOSM. Uruchom JOSM i włącz Preferencje, Zdalne sterowanie. Rozszerzenie ponawia próbę co minutę."
+  },
+  "josmNoPlugin": {
+    "message": "JOSM działa, ale brakuje wtyczki strava-heatmap. Zainstaluj ją w Preferencje, Wtyczki."
+  },
+  "josmForbidden": {
+    "message": "JOSM odmówił. W Preferencje, Zdalne sterowanie zezwól na „Odbieraj ciasteczka mapy cieplnej Strava z rozszerzenia przeglądarki”."
+  },
+  "josmError": {
+    "message": "JOSM zwrócił błąd."
+  },
+  "waiting": {
+    "message": "Oczekiwanie."
+  },
+  "loggedInUntil": {
+    "message": "Zalogowano. Ważne do $1"
+  },
+  "loggedIn": {
+    "message": "Zalogowano."
+  },
+  "loginExpired": {
+    "message": "Logowanie wygasło. Otwórz mapę cieplną Strava, aby je odnowić."
+  },
+  "notLoggedIn": {
+    "message": "Nie zalogowano. Otwórz mapę cieplną Strava i zaloguj się."
+  },
+  "checking": {
+    "message": "Sprawdzanie."
+  },
+  "needsAccess": {
+    "message": "Wymaga dostępu, patrz wyżej."
+  },
+  "waitingLogin": {
+    "message": "Oczekiwanie na logowanie do Strava."
+  }
+}

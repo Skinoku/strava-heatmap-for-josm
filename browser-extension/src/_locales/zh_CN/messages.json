@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Strava Heatmap for JOSM"
+  },
+  "extDescription": {
+    "message": "自动将您的 Strava 热力图登录信息发送到 JOSM 的 strava-heatmap 插件。无需再复制 Cookie。"
+  },
+  "permissionText": {
+    "message": "允许扩展读取您的 Strava 热力图登录信息，并与本机上的 JOSM 通信。"
+  },
+  "grant": {
+    "message": "允许访问"
+  },
+  "open": {
+    "message": "打开 Strava 热力图"
+  },
+  "send": {
+    "message": "立即发送到 JOSM"
+  },
+  "note": {
+    "message": "只发送热力图的 Cookie，且只发送到本机上的 JOSM（127.0.0.1）。Strava 仅允许依据热力图向 OpenStreetMap 描绘。"
+  },
+  "josmOk": {
+    "message": "登录信息已送达。请在 JOSM 的“影像”菜单 >“Strava 热力图”中添加热力图。"
+  },
+  "josmUnreachable": {
+    "message": "未找到 JOSM。请启动 JOSM 并启用“首选项 > 远程控制”。扩展每分钟会重试一次。"
+  },
+  "josmNoPlugin": {
+    "message": "JOSM 正在运行，但缺少 strava-heatmap 插件。请在“首选项 > 插件”中安装。"
+  },
+  "josmForbidden": {
+    "message": "JOSM 拒绝了请求。请在“首选项 > 远程控制”中允许“从浏览器扩展接收 Strava 热力图 Cookie”。"
+  },
+  "josmError": {
+    "message": "JOSM 返回了错误。"
+  },
+  "waiting": {
+    "message": "等待中。"
+  },
+  "loggedInUntil": {
+    "message": "已登录。有效期至 $1"
+  },
+  "loggedIn": {
+    "message": "已登录。"
+  },
+  "loginExpired": {
+    "message": "登录已过期。请打开 Strava 热力图以刷新。"
+  },
+  "notLoggedIn": {
+    "message": "未登录。请打开 Strava 热力图并登录。"
+  },
+  "checking": {
+    "message": "正在检查。"
+  },
+  "needsAccess": {
+    "message": "需要访问权限，见上方。"
+  },
+  "waitingLogin": {
+    "message": "正在等待 Strava 登录。"
+  }
+}

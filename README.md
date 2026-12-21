@@ -50,6 +50,17 @@ The dialog turns green when the login arrives. Then pick *Imagery → Strava hea
 The login lasts about a day. When it expires JOSM shows a notice with an **Open Strava heatmap** button.
 Click it; if you are still logged in to Strava, the new login reaches JOSM by itself.
 
+## Languages
+
+The plugin and the extension are translated into English, Italian, German, French, Spanish,
+Portuguese (Brazil), Polish, Russian, Ukrainian, Dutch, Czech, Japanese and Chinese (Simplified).
+
+- **JOSM plugin**: follows the language set in JOSM (*Preferences → Display → Language*).
+- **Extension**: follows the browser's language, which by default is the system language.
+
+Anything not translated falls back to English. Corrections are welcome: the plugin's texts are in
+`josm-plugin/po/<lang>.po` and the extension's in `browser-extension/src/_locales/<lang>/messages.json`.
+
 ## Privacy and permission
 
 - Your Strava password never goes through JOSM or the extension.
@@ -65,13 +76,13 @@ Click it; if you are still logged in to Strava, the new login reaches JOSM by it
 
 ## Building
 
-Requirements: JDK 17+, Ant, Python 3 (used only to zip the extension).
+Requirements: JDK 17+, Ant, Python 3 (turns the translations into JOSM's format and zips the extension).
 
 ```bash
 # JOSM plugin -> josm-plugin/dist/strava-heatmap.jar (downloads lib/josm-tested.jar if missing)
 cd josm-plugin
 ant            # build
-ant test       # cookie parsing checks
+ant test       # cookie parsing checks, and every text translated in po/*.po
 ant install    # copy into ~/.local/share/JOSM/plugins, then enable it in JOSM
 
 # Browser extension -> browser-extension/dist/{chrome,firefox}/ and .zip files

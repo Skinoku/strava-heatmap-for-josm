@@ -1,0 +1,144 @@
+# Chinese (Simplified) translation of the strava-heatmap JOSM plugin.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "Enable Remote Control"
+msgstr "启用远程控制"
+
+msgid "Let the browser extension talk to JOSM (Remote Control)."
+msgstr "允许浏览器扩展与 JOSM 通信（远程控制）。"
+
+msgid "Install browser extension"
+msgstr "安装浏览器扩展"
+
+msgid "Install the Strava Heatmap for JOSM extension in Firefox or Chrome."
+msgstr "在 Firefox 或 Chrome 中安装 Strava Heatmap for JOSM 扩展。"
+
+msgid "Open Strava heatmap"
+msgstr "打开 Strava 热力图"
+
+msgid "Log in to Strava and open the global heatmap. The extension then sends the login to JOSM automatically."
+msgstr "登录 Strava 并打开全球热力图。扩展随后会自动将登录信息发送到 JOSM。"
+
+msgid "Strava allows tracing from its heatmap into OpenStreetMap only."
+msgstr "Strava 仅允许依据其热力图向 OpenStreetMap 描绘。"
+
+msgid "Your Strava password never goes through JOSM; only the heatmap cookies do."
+msgstr "您的 Strava 密码绝不会经过 JOSM；只有热力图的 Cookie 会经过。"
+
+msgctxt "strava remote control"
+msgid "Enabled"
+msgstr "已启用"
+
+msgctxt "strava remote control"
+msgid "Disabled"
+msgstr "已禁用"
+
+msgid "Strava heatmap setup"
+msgstr "Strava 热力图设置"
+
+msgid "Strava login:"
+msgstr "Strava 登录："
+
+msgid "waiting for the browser extension..."
+msgstr "正在等待浏览器扩展..."
+
+msgid "expired, open the Strava heatmap in your browser to refresh it"
+msgstr "已过期，请在浏览器中打开 Strava 热力图以刷新"
+
+msgid "refused by Strava (HTTP {0}), open the Strava heatmap in your browser"
+msgstr "被 Strava 拒绝（HTTP {0}），请在浏览器中打开 Strava 热力图"
+
+msgctxt "strava login"
+msgid "received"
+msgstr "已收到"
+
+msgid "Received: {0}"
+msgstr "收到时间：{0}"
+
+msgid "Valid until: {0}"
+msgstr "有效期至：{0}"
+
+msgid "Receive Strava heatmap cookies from the browser extension"
+msgstr "从浏览器扩展接收 Strava 热力图 Cookie"
+
+msgid "Receive Strava heatmap cookies from the browser extension."
+msgstr "从浏览器扩展接收 Strava 热力图 Cookie。"
+
+msgid "All activities"
+msgstr "所有活动"
+
+msgctxt "strava sport"
+msgid "Ride"
+msgstr "骑行"
+
+msgctxt "strava sport"
+msgid "Run"
+msgstr "跑步"
+
+msgctxt "strava sport"
+msgid "Water"
+msgstr "水上运动"
+
+msgctxt "strava sport"
+msgid "Winter"
+msgstr "冬季运动"
+
+msgctxt "strava colour"
+msgid "Hot"
+msgstr "热度"
+
+msgctxt "strava colour"
+msgid "Blue"
+msgstr "蓝色"
+
+msgctxt "strava colour"
+msgid "Purple"
+msgstr "紫色"
+
+msgctxt "strava colour"
+msgid "Gray"
+msgstr "灰色"
+
+msgctxt "strava colour"
+msgid "Blue-red"
+msgstr "蓝红"
+
+msgid "Strava heatmap: login refreshed, reloading the heatmap."
+msgstr "Strava 热力图：登录已刷新，正在重新加载热力图。"
+
+msgid "Strava heatmap: login received. Add the heatmap from the {0} menu."
+msgstr "Strava 热力图：已收到登录信息。请从“{0}”菜单添加热力图。"
+
+msgid "Strava heatmap"
+msgstr "Strava 热力图"
+
+msgid "Add heatmap: {0}"
+msgstr "添加热力图：{0}"
+
+msgctxt "strava menu"
+msgid "Colour"
+msgstr "颜色"
+
+msgid "Refresh Strava login (opens browser)"
+msgstr "刷新 Strava 登录（打开浏览器）"
+
+msgid "Setup and status..."
+msgstr "设置和状态..."
+
+msgid "Strava heatmap ({0}, {1})"
+msgstr "Strava 热力图（{0}，{1}）"
+
+msgid "Strava refused the heatmap login (HTTP {0})."
+msgstr "Strava 拒绝了热力图登录（HTTP {0}）。"
+
+msgid "The Strava heatmap login has expired."
+msgstr "Strava 热力图登录已过期。"
+
+msgid "Open the Strava heatmap in your browser while logged in: the extension sends the new login to JOSM."
+msgstr "请在已登录状态下用浏览器打开 Strava 热力图：扩展会将新的登录信息发送到 JOSM。"
+
+msgid "Strava global heatmap as imagery, with the login sent automatically by a browser extension. No more copying cookies by hand."
+msgstr "将 Strava 全球热力图用作影像图层，登录信息由浏览器扩展自动发送。无需再手动复制 Cookie。"

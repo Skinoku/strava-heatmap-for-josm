@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Strava Heatmap for JOSM"
+  },
+  "extDescription": {
+    "message": "Invia automaticamente l’accesso alla heatmap di Strava al plugin strava-heatmap di JOSM. Niente più cookie da copiare."
+  },
+  "permissionText": {
+    "message": "Consenti all’estensione di leggere l’accesso alla heatmap di Strava e di comunicare con JOSM su questo computer."
+  },
+  "grant": {
+    "message": "Consenti l’accesso"
+  },
+  "open": {
+    "message": "Apri la heatmap di Strava"
+  },
+  "send": {
+    "message": "Invia a JOSM ora"
+  },
+  "note": {
+    "message": "Vengono inviati solo i cookie della heatmap, e solo a JOSM su questo computer (127.0.0.1). Strava consente di ricalcare dalla heatmap solo in OpenStreetMap."
+  },
+  "josmOk": {
+    "message": "Accesso consegnato. In JOSM aggiungi la heatmap dal menu Immagini, Heatmap di Strava."
+  },
+  "josmUnreachable": {
+    "message": "JOSM non trovato. Avvia JOSM e abilita Preferenze, Controllo remoto. L’estensione riprova ogni minuto."
+  },
+  "josmNoPlugin": {
+    "message": "JOSM è in esecuzione ma manca il plugin strava-heatmap. Installalo da Preferenze, Plugin."
+  },
+  "josmForbidden": {
+    "message": "JOSM ha rifiutato. In Preferenze, Controllo remoto, consenti «Ricevi i cookie della heatmap di Strava dall’estensione del browser»."
+  },
+  "josmError": {
+    "message": "JOSM ha restituito un errore."
+  },
+  "waiting": {
+    "message": "In attesa."
+  },
+  "loggedInUntil": {
+    "message": "Accesso effettuato. Valido fino a $1"
+  },
+  "loggedIn": {
+    "message": "Accesso effettuato."
+  },
+  "loginExpired": {
+    "message": "Accesso scaduto. Apri la heatmap di Strava per rinnovarlo."
+  },
+  "notLoggedIn": {
+    "message": "Accesso non effettuato. Apri la heatmap di Strava e accedi."
+  },
+  "checking": {
+    "message": "Verifica in corso."
+  },
+  "needsAccess": {
+    "message": "Serve l’autorizzazione, vedi sopra."
+  },
+  "waitingLogin": {
+    "message": "In attesa di un accesso a Strava."
+  }
+}

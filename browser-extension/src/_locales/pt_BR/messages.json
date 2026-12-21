@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Strava Heatmap for JOSM"
+  },
+  "extDescription": {
+    "message": "Envia automaticamente seu login do mapa de calor do Strava ao plugin strava-heatmap do JOSM. Chega de copiar cookies."
+  },
+  "permissionText": {
+    "message": "Permita que a extensão leia seu login do mapa de calor do Strava e se comunique com o JOSM neste computador."
+  },
+  "grant": {
+    "message": "Permitir acesso"
+  },
+  "open": {
+    "message": "Abrir o mapa de calor do Strava"
+  },
+  "send": {
+    "message": "Enviar ao JOSM agora"
+  },
+  "note": {
+    "message": "Apenas os cookies do mapa de calor são enviados, e somente ao JOSM neste computador (127.0.0.1). O Strava permite traçar a partir do mapa de calor apenas para o OpenStreetMap."
+  },
+  "josmOk": {
+    "message": "Login entregue. No JOSM, adicione o mapa de calor pelo menu Imagens, Mapa de calor do Strava."
+  },
+  "josmUnreachable": {
+    "message": "JOSM não encontrado. Inicie o JOSM e ative Preferências, Controle remoto. A extensão tenta de novo a cada minuto."
+  },
+  "josmNoPlugin": {
+    "message": "O JOSM está aberto, mas falta o plugin strava-heatmap. Instale-o em Preferências, Plugins."
+  },
+  "josmForbidden": {
+    "message": "O JOSM recusou. Em Preferências, Controle remoto, permita “Receber os cookies do mapa de calor do Strava da extensão do navegador”."
+  },
+  "josmError": {
+    "message": "O JOSM retornou um erro."
+  },
+  "waiting": {
+    "message": "Aguardando."
+  },
+  "loggedInUntil": {
+    "message": "Login feito. Válido até $1"
+  },
+  "loggedIn": {
+    "message": "Login feito."
+  },
+  "loginExpired": {
+    "message": "Login expirado. Abra o mapa de calor do Strava para renová-lo."
+  },
+  "notLoggedIn": {
+    "message": "Sem login. Abra o mapa de calor do Strava e entre."
+  },
+  "checking": {
+    "message": "Verificando."
+  },
+  "needsAccess": {
+    "message": "Precisa de acesso, veja acima."
+  },
+  "waitingLogin": {
+    "message": "Aguardando um login do Strava."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Strava Heatmap for JOSM"
+  },
+  "extDescription": {
+    "message": "Stuurt uw Strava-heatmap-aanmelding automatisch naar de JOSM-plug-in strava-heatmap. Nooit meer cookies kopiëren."
+  },
+  "permissionText": {
+    "message": "Sta de extensie toe uw Strava-heatmap-aanmelding te lezen en met JOSM op deze computer te communiceren."
+  },
+  "grant": {
+    "message": "Toegang toestaan"
+  },
+  "open": {
+    "message": "Strava-heatmap openen"
+  },
+  "send": {
+    "message": "Nu naar JOSM sturen"
+  },
+  "note": {
+    "message": "Alleen de heatmap-cookies worden verstuurd, en alleen naar JOSM op deze computer (127.0.0.1). Strava staat overtrekken vanaf de heatmap alleen toe voor OpenStreetMap."
+  },
+  "josmOk": {
+    "message": "Aanmelding afgeleverd. Voeg in JOSM de heatmap toe via het menu Achtergrond, Strava-heatmap."
+  },
+  "josmUnreachable": {
+    "message": "JOSM niet gevonden. Start JOSM en schakel Voorkeuren, Afstandsbediening in. De extensie probeert het elke minuut opnieuw."
+  },
+  "josmNoPlugin": {
+    "message": "JOSM draait, maar de plug-in strava-heatmap ontbreekt. Installeer die via Voorkeuren, Plug-ins."
+  },
+  "josmForbidden": {
+    "message": "JOSM weigerde. Sta in Voorkeuren, Afstandsbediening „Strava-heatmap-cookies ontvangen van de browserextensie” toe."
+  },
+  "josmError": {
+    "message": "JOSM gaf een fout terug."
+  },
+  "waiting": {
+    "message": "Wachten."
+  },
+  "loggedInUntil": {
+    "message": "Aangemeld. Geldig tot $1"
+  },
+  "loggedIn": {
+    "message": "Aangemeld."
+  },
+  "loginExpired": {
+    "message": "Aanmelding verlopen. Open de Strava-heatmap om deze te vernieuwen."
+  },
+  "notLoggedIn": {
+    "message": "Niet aangemeld. Open de Strava-heatmap en meld u aan."
+  },
+  "checking": {
+    "message": "Controleren."
+  },
+  "needsAccess": {
+    "message": "Toegang nodig, zie hierboven."
+  },
+  "waitingLogin": {
+    "message": "Wachten op een Strava-aanmelding."
+  }
+}

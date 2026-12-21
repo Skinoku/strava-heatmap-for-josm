@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Strava Heatmap for JOSM"
+  },
+  "extDescription": {
+    "message": "Sends your Strava heatmap login to the JOSM strava-heatmap plugin automatically. No more copying cookies."
+  },
+  "permissionText": {
+    "message": "Allow the extension to read your Strava heatmap login and talk to JOSM on this computer."
+  },
+  "grant": {
+    "message": "Allow access"
+  },
+  "open": {
+    "message": "Open Strava heatmap"
+  },
+  "send": {
+    "message": "Send to JOSM now"
+  },
+  "note": {
+    "message": "Only the heatmap cookies are sent, and only to JOSM on this computer (127.0.0.1). Strava allows tracing from the heatmap into OpenStreetMap only."
+  },
+  "josmOk": {
+    "message": "Login delivered. In JOSM, add the heatmap from the Imagery menu, Strava heatmap."
+  },
+  "josmUnreachable": {
+    "message": "JOSM not found. Start JOSM and enable Preferences, Remote Control. The extension keeps retrying every minute."
+  },
+  "josmNoPlugin": {
+    "message": "JOSM is running but the strava-heatmap plugin is missing. Install it in Preferences, Plugins."
+  },
+  "josmForbidden": {
+    "message": "JOSM refused. In Preferences, Remote Control, allow “Receive Strava heatmap cookies from the browser extension”."
+  },
+  "josmError": {
+    "message": "JOSM returned an error."
+  },
+  "waiting": {
+    "message": "Waiting."
+  },
+  "loggedInUntil": {
+    "message": "Logged in. Valid until $1"
+  },
+  "loggedIn": {
+    "message": "Logged in."
+  },
+  "loginExpired": {
+    "message": "Login expired. Open the Strava heatmap to refresh it."
+  },
+  "notLoggedIn": {
+    "message": "Not logged in. Open the Strava heatmap and log in."
+  },
+  "checking": {
+    "message": "Checking."
+  },
+  "needsAccess": {
+    "message": "Needs access, see above."
+  },
+  "waitingLogin": {
+    "message": "Waiting for a Strava login."
+  }
+}

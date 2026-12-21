@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Strava Heatmap for JOSM"
+  },
+  "extDescription": {
+    "message": "Автоматично передає ваш вхід у теплову карту Strava втулку JOSM strava-heatmap. Більше не потрібно копіювати cookie."
+  },
+  "permissionText": {
+    "message": "Дозвольте розширенню читати ваш вхід у теплову карту Strava і зв’язуватися з JOSM на цьому комп’ютері."
+  },
+  "grant": {
+    "message": "Дозволити доступ"
+  },
+  "open": {
+    "message": "Відкрити теплову карту Strava"
+  },
+  "send": {
+    "message": "Надіслати в JOSM зараз"
+  },
+  "note": {
+    "message": "Надсилаються лише cookie теплової карти і лише в JOSM на цьому комп’ютері (127.0.0.1). Strava дозволяє обводити з теплової карти лише для OpenStreetMap."
+  },
+  "josmOk": {
+    "message": "Вхід передано. У JOSM додайте теплову карту через меню Підкладка, Теплова карта Strava."
+  },
+  "josmUnreachable": {
+    "message": "JOSM не знайдено. Запустіть JOSM і увімкніть Налаштування, Віддалене керування. Розширення повторює спробу щохвилини."
+  },
+  "josmNoPlugin": {
+    "message": "JOSM запущено, але втулки strava-heatmap немає. Встановіть її в Налаштування, Втулки."
+  },
+  "josmForbidden": {
+    "message": "JOSM відмовив. У Налаштування, Віддалене керування дозвольте «Отримувати cookie теплової карти Strava від розширення браузера»."
+  },
+  "josmError": {
+    "message": "JOSM повернув помилку."
+  },
+  "waiting": {
+    "message": "Очікування."
+  },
+  "loggedInUntil": {
+    "message": "Вхід виконано. Дійсний до $1"
+  },
+  "loggedIn": {
+    "message": "Вхід виконано."
+  },
+  "loginExpired": {
+    "message": "Термін входу минув. Відкрийте теплову карту Strava, щоб оновити його."
+  },
+  "notLoggedIn": {
+    "message": "Вхід не виконано. Відкрийте теплову карту Strava і увійдіть."
+  },
+  "checking": {
+    "message": "Перевірка."
+  },
+  "needsAccess": {
+    "message": "Потрібен доступ, див. вище."
+  },
+  "waitingLogin": {
+    "message": "Очікування входу в Strava."
+  }
+}

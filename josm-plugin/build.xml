@@ -3,6 +3,7 @@
   Standalone build for the strava-heatmap JOSM plugin.
     ant            compile and package dist/strava-heatmap.jar
     ant install    also copy the jar into the local JOSM plugins folder
+  Translations live in po/<lang>.po; tools/po2lang.py (Python 3) turns them into data/<lang>.lang.
   Needs lib/josm-tested.jar at the repository root (ant fetch-josm downloads it).
 -->
 <project name="strava-heatmap" default="dist" basedir=".">
@@ -13,6 +14,9 @@
     <property name="dist.dir" location="dist"/>
     <property name="plugin.jar" location="${dist.dir}/${ant.project.name}.jar"/>
     <property name="josm.plugins.dir" location="${user.home}/.local/share/JOSM/plugins"/>
+    <property name="i18n.dir" location="build-i18n"/>
+    <property name="python" value="python3"/>
+    <property name="plugin.description" value="Strava global heatmap as imagery, with the login sent automatically by a browser extension. No more copying cookies by hand."/>
 
     <target name="fetch-josm" unless="josm.present">
         <mkdir dir="../lib"/>
@@ -33,13 +37,27 @@
         </javac>
     </target>
 
-    <target name="dist" depends="compile">
+    <!-- po/*.po -> data/*.lang (read by JOSM from the jar) and the translated Plugin-Description -->
+    <target name="i18n">
+        <delete dir="${i18n.dir}"/>
+        <exec executable="${python}" failonerror="true">
+            <arg value="tools/po2lang.py"/>
+            <arg value="build"/>
+            <arg value="po"/>
+            <arg value="${i18n.dir}"/>
+            <arg value="${plugin.description}"/>
+        </exec>
+    </target>
+
+    <target name="dist" depends="compile,i18n">
         <mkdir dir="${dist.dir}"/>
-        <jar destfile="${plugin.jar}" basedir="${build.dir}" excludes="test/**">
+        <jar destfile="${plugin.jar}" basedir="${build.dir}" excludes="test/**"
+             manifest="${i18n.dir}/MANIFEST.MF" manifestencoding="UTF-8">
             <fileset dir=".." includes="LICENSE"/>
+            <fileset dir="${i18n.dir}" includes="data/*.lang"/>
             <manifest>
                 <attribute name="Plugin-Class" value="org.openstreetmap.josm.plugins.stravaheatmap.StravaHeatmapPlugin"/>
-                <attribute name="Plugin-Description" value="Strava global heatmap as imagery, with the login sent automatically by a browser extension. No more copying cookies by hand."/>
+                <attribute name="Plugin-Description" value="${plugin.description}"/>
                 <attribute name="Plugin-Version" value="${plugin.version}"/>
                 <attribute name="Plugin-Mainversion" value="${plugin.main.version}"/>
                 <attribute name="Plugin-Minimum-Java-Version" value="17"/>
@@ -51,6 +69,14 @@
     </target>
 
     <target name="test" depends="compile">
+        <!-- every tr()/trc() string translated, placeholders intact -->
+        <exec executable="${python}" failonerror="true">
+            <arg value="tools/po2lang.py"/>
+            <arg value="check"/>
+            <arg value="po"/>
+            <arg value="src"/>
+            <arg value="${plugin.description}"/>
+        </exec>
         <mkdir dir="${build.dir}/test"/>
         <javac srcdir="test" destdir="${build.dir}/test" release="17" encoding="UTF-8" includeantruntime="false">
             <classpath><pathelement location="${josm.jar}"/><pathelement location="${build.dir}"/></classpath>
@@ -73,5 +99,6 @@
     <target name="clean">
         <delete dir="${build.dir}"/>
         <delete dir="${dist.dir}"/>
+        <delete dir="${i18n.dir}"/>
     </target>
 </project>

@@ -1,0 +1,144 @@
+# French translation of the strava-heatmap JOSM plugin.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr\n"
+
+msgid "Enable Remote Control"
+msgstr "Activer le contrôle à distance"
+
+msgid "Let the browser extension talk to JOSM (Remote Control)."
+msgstr "Permettre à l’extension du navigateur de communiquer avec JOSM (contrôle à distance)."
+
+msgid "Install browser extension"
+msgstr "Installer l’extension du navigateur"
+
+msgid "Install the Strava Heatmap for JOSM extension in Firefox or Chrome."
+msgstr "Installez l’extension Strava Heatmap for JOSM dans Firefox ou Chrome."
+
+msgid "Open Strava heatmap"
+msgstr "Ouvrir la carte de chaleur Strava"
+
+msgid "Log in to Strava and open the global heatmap. The extension then sends the login to JOSM automatically."
+msgstr "Connectez-vous à Strava et ouvrez la carte de chaleur globale. L’extension envoie ensuite automatiquement la connexion à JOSM."
+
+msgid "Strava allows tracing from its heatmap into OpenStreetMap only."
+msgstr "Strava autorise le traçage depuis sa carte de chaleur uniquement vers OpenStreetMap."
+
+msgid "Your Strava password never goes through JOSM; only the heatmap cookies do."
+msgstr "Votre mot de passe Strava ne passe jamais par JOSM ; seuls les cookies de la carte de chaleur y passent."
+
+msgctxt "strava remote control"
+msgid "Enabled"
+msgstr "Activé"
+
+msgctxt "strava remote control"
+msgid "Disabled"
+msgstr "Désactivé"
+
+msgid "Strava heatmap setup"
+msgstr "Configuration de la carte de chaleur Strava"
+
+msgid "Strava login:"
+msgstr "Connexion Strava :"
+
+msgid "waiting for the browser extension..."
+msgstr "en attente de l’extension du navigateur..."
+
+msgid "expired, open the Strava heatmap in your browser to refresh it"
+msgstr "expirée, ouvrez la carte de chaleur Strava dans votre navigateur pour la renouveler"
+
+msgid "refused by Strava (HTTP {0}), open the Strava heatmap in your browser"
+msgstr "refusée par Strava (HTTP {0}), ouvrez la carte de chaleur Strava dans votre navigateur"
+
+msgctxt "strava login"
+msgid "received"
+msgstr "reçue"
+
+msgid "Received: {0}"
+msgstr "Reçue : {0}"
+
+msgid "Valid until: {0}"
+msgstr "Valide jusqu’au : {0}"
+
+msgid "Receive Strava heatmap cookies from the browser extension"
+msgstr "Recevoir les cookies de la carte de chaleur Strava depuis l’extension du navigateur"
+
+msgid "Receive Strava heatmap cookies from the browser extension."
+msgstr "Recevoir les cookies de la carte de chaleur Strava depuis l’extension du navigateur."
+
+msgid "All activities"
+msgstr "Toutes les activités"
+
+msgctxt "strava sport"
+msgid "Ride"
+msgstr "Vélo"
+
+msgctxt "strava sport"
+msgid "Run"
+msgstr "Course à pied"
+
+msgctxt "strava sport"
+msgid "Water"
+msgstr "Sports nautiques"
+
+msgctxt "strava sport"
+msgid "Winter"
+msgstr "Sports d’hiver"
+
+msgctxt "strava colour"
+msgid "Hot"
+msgstr "Chaud"
+
+msgctxt "strava colour"
+msgid "Blue"
+msgstr "Bleu"
+
+msgctxt "strava colour"
+msgid "Purple"
+msgstr "Violet"
+
+msgctxt "strava colour"
+msgid "Gray"
+msgstr "Gris"
+
+msgctxt "strava colour"
+msgid "Blue-red"
+msgstr "Bleu-rouge"
+
+msgid "Strava heatmap: login refreshed, reloading the heatmap."
+msgstr "Carte de chaleur Strava : connexion renouvelée, rechargement de la carte de chaleur."
+
+msgid "Strava heatmap: login received. Add the heatmap from the {0} menu."
+msgstr "Carte de chaleur Strava : connexion reçue. Ajoutez la carte de chaleur depuis le menu {0}."
+
+msgid "Strava heatmap"
+msgstr "Carte de chaleur Strava"
+
+msgid "Add heatmap: {0}"
+msgstr "Ajouter la carte de chaleur : {0}"
+
+msgctxt "strava menu"
+msgid "Colour"
+msgstr "Couleur"
+
+msgid "Refresh Strava login (opens browser)"
+msgstr "Renouveler la connexion Strava (ouvre le navigateur)"
+
+msgid "Setup and status..."
+msgstr "Configuration et état..."
+
+msgid "Strava heatmap ({0}, {1})"
+msgstr "Carte de chaleur Strava ({0}, {1})"
+
+msgid "Strava refused the heatmap login (HTTP {0})."
+msgstr "Strava a refusé la connexion à la carte de chaleur (HTTP {0})."
+
+msgid "The Strava heatmap login has expired."
+msgstr "La connexion à la carte de chaleur Strava a expiré."
+
+msgid "Open the Strava heatmap in your browser while logged in: the extension sends the new login to JOSM."
+msgstr "Ouvrez la carte de chaleur Strava dans votre navigateur en étant connecté : l’extension envoie la nouvelle connexion à JOSM."
+
+msgid "Strava global heatmap as imagery, with the login sent automatically by a browser extension. No more copying cookies by hand."
+msgstr "Carte de chaleur globale Strava comme imagerie, avec la connexion envoyée automatiquement par une extension du navigateur. Fini la copie manuelle des cookies."

@@ -1,0 +1,144 @@
+# Russian translation of the strava-heatmap JOSM plugin.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+
+msgid "Enable Remote Control"
+msgstr "Включить удалённое управление"
+
+msgid "Let the browser extension talk to JOSM (Remote Control)."
+msgstr "Разрешите расширению браузера связываться с JOSM (удалённое управление)."
+
+msgid "Install browser extension"
+msgstr "Установить расширение браузера"
+
+msgid "Install the Strava Heatmap for JOSM extension in Firefox or Chrome."
+msgstr "Установите расширение Strava Heatmap for JOSM в Firefox или Chrome."
+
+msgid "Open Strava heatmap"
+msgstr "Открыть тепловую карту Strava"
+
+msgid "Log in to Strava and open the global heatmap. The extension then sends the login to JOSM automatically."
+msgstr "Войдите в Strava и откройте глобальную тепловую карту. Затем расширение автоматически передаст вход в JOSM."
+
+msgid "Strava allows tracing from its heatmap into OpenStreetMap only."
+msgstr "Strava разрешает обрисовку по своей тепловой карте только для OpenStreetMap."
+
+msgid "Your Strava password never goes through JOSM; only the heatmap cookies do."
+msgstr "Ваш пароль Strava никогда не проходит через JOSM; передаются только cookie тепловой карты."
+
+msgctxt "strava remote control"
+msgid "Enabled"
+msgstr "Включено"
+
+msgctxt "strava remote control"
+msgid "Disabled"
+msgstr "Выключено"
+
+msgid "Strava heatmap setup"
+msgstr "Настройка тепловой карты Strava"
+
+msgid "Strava login:"
+msgstr "Вход в Strava:"
+
+msgid "waiting for the browser extension..."
+msgstr "ожидание расширения браузера..."
+
+msgid "expired, open the Strava heatmap in your browser to refresh it"
+msgstr "истёк, откройте тепловую карту Strava в браузере, чтобы обновить его"
+
+msgid "refused by Strava (HTTP {0}), open the Strava heatmap in your browser"
+msgstr "отклонён Strava (HTTP {0}), откройте тепловую карту Strava в браузере"
+
+msgctxt "strava login"
+msgid "received"
+msgstr "получен"
+
+msgid "Received: {0}"
+msgstr "Получен: {0}"
+
+msgid "Valid until: {0}"
+msgstr "Действителен до: {0}"
+
+msgid "Receive Strava heatmap cookies from the browser extension"
+msgstr "Получать cookie тепловой карты Strava от расширения браузера"
+
+msgid "Receive Strava heatmap cookies from the browser extension."
+msgstr "Получать cookie тепловой карты Strava от расширения браузера."
+
+msgid "All activities"
+msgstr "Все активности"
+
+msgctxt "strava sport"
+msgid "Ride"
+msgstr "Велосипед"
+
+msgctxt "strava sport"
+msgid "Run"
+msgstr "Бег"
+
+msgctxt "strava sport"
+msgid "Water"
+msgstr "Водные виды спорта"
+
+msgctxt "strava sport"
+msgid "Winter"
+msgstr "Зимние виды спорта"
+
+msgctxt "strava colour"
+msgid "Hot"
+msgstr "Горячий"
+
+msgctxt "strava colour"
+msgid "Blue"
+msgstr "Синий"
+
+msgctxt "strava colour"
+msgid "Purple"
+msgstr "Фиолетовый"
+
+msgctxt "strava colour"
+msgid "Gray"
+msgstr "Серый"
+
+msgctxt "strava colour"
+msgid "Blue-red"
+msgstr "Сине-красный"
+
+msgid "Strava heatmap: login refreshed, reloading the heatmap."
+msgstr "Тепловая карта Strava: вход обновлён, карта перезагружается."
+
+msgid "Strava heatmap: login received. Add the heatmap from the {0} menu."
+msgstr "Тепловая карта Strava: вход получен. Добавьте тепловую карту через меню {0}."
+
+msgid "Strava heatmap"
+msgstr "Тепловая карта Strava"
+
+msgid "Add heatmap: {0}"
+msgstr "Добавить тепловую карту: {0}"
+
+msgctxt "strava menu"
+msgid "Colour"
+msgstr "Цвет"
+
+msgid "Refresh Strava login (opens browser)"
+msgstr "Обновить вход в Strava (откроется браузер)"
+
+msgid "Setup and status..."
+msgstr "Настройка и состояние..."
+
+msgid "Strava heatmap ({0}, {1})"
+msgstr "Тепловая карта Strava ({0}, {1})"
+
+msgid "Strava refused the heatmap login (HTTP {0})."
+msgstr "Strava отклонила вход для тепловой карты (HTTP {0})."
+
+msgid "The Strava heatmap login has expired."
+msgstr "Срок действия входа в тепловую карту Strava истёк."
+
+msgid "Open the Strava heatmap in your browser while logged in: the extension sends the new login to JOSM."
+msgstr "Откройте тепловую карту Strava в браузере, войдя в аккаунт: расширение передаст новый вход в JOSM."
+
+msgid "Strava global heatmap as imagery, with the login sent automatically by a browser extension. No more copying cookies by hand."
+msgstr "Глобальная тепловая карта Strava в качестве подложки; вход автоматически передаёт расширение браузера. Больше не нужно копировать cookie вручную."

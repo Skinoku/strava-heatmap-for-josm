@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Strava Heatmap for JOSM"
+  },
+  "extDescription": {
+    "message": "Envía automáticamente tu sesión del mapa de calor de Strava al complemento strava-heatmap de JOSM. Se acabó copiar cookies."
+  },
+  "permissionText": {
+    "message": "Permite que la extensión lea tu sesión del mapa de calor de Strava y se comunique con JOSM en este ordenador."
+  },
+  "grant": {
+    "message": "Permitir el acceso"
+  },
+  "open": {
+    "message": "Abrir el mapa de calor de Strava"
+  },
+  "send": {
+    "message": "Enviar a JOSM ahora"
+  },
+  "note": {
+    "message": "Solo se envían las cookies del mapa de calor, y solo a JOSM en este ordenador (127.0.0.1). Strava solo permite calcar desde el mapa de calor para OpenStreetMap."
+  },
+  "josmOk": {
+    "message": "Sesión entregada. En JOSM, añade el mapa de calor desde el menú Imágenes, Mapa de calor de Strava."
+  },
+  "josmUnreachable": {
+    "message": "No se encuentra JOSM. Inicia JOSM y activa Preferencias, Control remoto. La extensión lo reintenta cada minuto."
+  },
+  "josmNoPlugin": {
+    "message": "JOSM está en marcha pero falta el complemento strava-heatmap. Instálalo en Preferencias, Complementos."
+  },
+  "josmForbidden": {
+    "message": "JOSM lo rechazó. En Preferencias, Control remoto, permite «Recibir las cookies del mapa de calor de Strava desde la extensión del navegador»."
+  },
+  "josmError": {
+    "message": "JOSM devolvió un error."
+  },
+  "waiting": {
+    "message": "Esperando."
+  },
+  "loggedInUntil": {
+    "message": "Sesión iniciada. Válida hasta $1"
+  },
+  "loggedIn": {
+    "message": "Sesión iniciada."
+  },
+  "loginExpired": {
+    "message": "Sesión caducada. Abre el mapa de calor de Strava para renovarla."
+  },
+  "notLoggedIn": {
+    "message": "Sin sesión. Abre el mapa de calor de Strava e inicia sesión."
+  },
+  "checking": {
+    "message": "Comprobando."
+  },
+  "needsAccess": {
+    "message": "Necesita acceso, mira arriba."
+  },
+  "waitingLogin": {
+    "message": "Esperando una sesión de Strava."
+  }
+}

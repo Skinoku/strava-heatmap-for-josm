@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Strava Heatmap for JOSM"
+  },
+  "extDescription": {
+    "message": "Sendet Ihre Strava-Heatmap-Anmeldung automatisch an das JOSM-Plugin strava-heatmap. Nie wieder Cookies kopieren."
+  },
+  "permissionText": {
+    "message": "Erlauben Sie der Erweiterung, Ihre Strava-Heatmap-Anmeldung zu lesen und mit JOSM auf diesem Computer zu kommunizieren."
+  },
+  "grant": {
+    "message": "Zugriff erlauben"
+  },
+  "open": {
+    "message": "Strava-Heatmap öffnen"
+  },
+  "send": {
+    "message": "Jetzt an JOSM senden"
+  },
+  "note": {
+    "message": "Nur die Heatmap-Cookies werden gesendet, und nur an JOSM auf diesem Computer (127.0.0.1). Strava erlaubt das Abzeichnen aus der Heatmap nur für OpenStreetMap."
+  },
+  "josmOk": {
+    "message": "Anmeldung übergeben. Fügen Sie die Heatmap in JOSM über das Menü Hintergrund, Strava-Heatmap hinzu."
+  },
+  "josmUnreachable": {
+    "message": "JOSM nicht gefunden. Starten Sie JOSM und aktivieren Sie Einstellungen, Fernsteuerung. Die Erweiterung versucht es jede Minute erneut."
+  },
+  "josmNoPlugin": {
+    "message": "JOSM läuft, aber das Plugin strava-heatmap fehlt. Installieren Sie es unter Einstellungen, Plugins."
+  },
+  "josmForbidden": {
+    "message": "JOSM hat abgelehnt. Erlauben Sie unter Einstellungen, Fernsteuerung „Strava-Heatmap-Cookies von der Browsererweiterung empfangen“."
+  },
+  "josmError": {
+    "message": "JOSM hat einen Fehler gemeldet."
+  },
+  "waiting": {
+    "message": "Warte."
+  },
+  "loggedInUntil": {
+    "message": "Angemeldet. Gültig bis $1"
+  },
+  "loggedIn": {
+    "message": "Angemeldet."
+  },
+  "loginExpired": {
+    "message": "Anmeldung abgelaufen. Öffnen Sie die Strava-Heatmap, um sie zu erneuern."
+  },
+  "notLoggedIn": {
+    "message": "Nicht angemeldet. Öffnen Sie die Strava-Heatmap und melden Sie sich an."
+  },
+  "checking": {
+    "message": "Wird geprüft."
+  },
+  "needsAccess": {
+    "message": "Zugriff nötig, siehe oben."
+  },
+  "waitingLogin": {
+    "message": "Warte auf eine Strava-Anmeldung."
+  }
+}

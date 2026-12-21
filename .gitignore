@@ -2,3 +2,4 @@ lib/
 josm-plugin/build/
 josm-plugin/dist/
 browser-extension/dist/
+josm-plugin/build-i18n/

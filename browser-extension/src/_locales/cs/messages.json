@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Strava Heatmap for JOSM"
+  },
+  "extDescription": {
+    "message": "Automaticky posílá vaše přihlášení k teplotní mapě Strava do zásuvného modulu JOSM strava-heatmap. Už žádné kopírování cookies."
+  },
+  "permissionText": {
+    "message": "Povolte rozšíření číst vaše přihlášení k teplotní mapě Strava a komunikovat s JOSM na tomto počítači."
+  },
+  "grant": {
+    "message": "Povolit přístup"
+  },
+  "open": {
+    "message": "Otevřít teplotní mapu Strava"
+  },
+  "send": {
+    "message": "Odeslat do JOSM nyní"
+  },
+  "note": {
+    "message": "Odesílají se pouze cookies teplotní mapy, a to jen do JOSM na tomto počítači (127.0.0.1). Strava povoluje obkreslování z teplotní mapy pouze do OpenStreetMap."
+  },
+  "josmOk": {
+    "message": "Přihlášení předáno. V JOSM přidejte teplotní mapu z nabídky Podkladové snímky, Teplotní mapa Strava."
+  },
+  "josmUnreachable": {
+    "message": "JOSM nenalezen. Spusťte JOSM a zapněte Nastavení, Dálkové ovládání. Rozšíření to zkouší znovu každou minutu."
+  },
+  "josmNoPlugin": {
+    "message": "JOSM běží, ale chybí zásuvný modul strava-heatmap. Nainstalujte ho v Nastavení, Zásuvné moduly."
+  },
+  "josmForbidden": {
+    "message": "JOSM odmítl. V Nastavení, Dálkové ovládání povolte „Přijímat cookies teplotní mapy Strava z rozšíření prohlížeče“."
+  },
+  "josmError": {
+    "message": "JOSM vrátil chybu."
+  },
+  "waiting": {
+    "message": "Čeká se."
+  },
+  "loggedInUntil": {
+    "message": "Přihlášeno. Platné do $1"
+  },
+  "loggedIn": {
+    "message": "Přihlášeno."
+  },
+  "loginExpired": {
+    "message": "Přihlášení vypršelo. Otevřete teplotní mapu Strava a obnovte ho."
+  },
+  "notLoggedIn": {
+    "message": "Nepřihlášeno. Otevřete teplotní mapu Strava a přihlaste se."
+  },
+  "checking": {
+    "message": "Kontroluje se."
+  },
+  "needsAccess": {
+    "message": "Potřebuje přístup, viz výše."
+  },
+  "waitingLogin": {
+    "message": "Čeká se na přihlášení do Strava."
+  }
+}

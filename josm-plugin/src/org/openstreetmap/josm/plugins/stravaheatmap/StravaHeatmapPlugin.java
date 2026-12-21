@@ -2,6 +2,7 @@
 package org.openstreetmap.josm.plugins.stravaheatmap;
 
 import static org.openstreetmap.josm.tools.I18n.tr;
+import static org.openstreetmap.josm.tools.I18n.trc;
 
 import java.awt.event.ActionEvent;
 import java.net.URI;
@@ -55,16 +56,17 @@ public class StravaHeatmapPlugin extends Plugin {
     private static final Map<String, String> COLORS = new LinkedHashMap<>();
 
     static {
+        // with a context: JOSM's own translations of "Run", "Hot"... (verbs, adjectives) would win otherwise
         SPORTS.put("all", tr("All activities"));
-        SPORTS.put("ride", tr("Ride"));
-        SPORTS.put("run", tr("Run"));
-        SPORTS.put("water", tr("Water"));
-        SPORTS.put("winter", tr("Winter"));
-        COLORS.put("hot", tr("Hot"));
-        COLORS.put("blue", tr("Blue"));
-        COLORS.put("purple", tr("Purple"));
-        COLORS.put("gray", tr("Gray"));
-        COLORS.put("bluered", tr("Blue-red"));
+        SPORTS.put("ride", trc("strava sport", "Ride"));
+        SPORTS.put("run", trc("strava sport", "Run"));
+        SPORTS.put("water", trc("strava sport", "Water"));
+        SPORTS.put("winter", trc("strava sport", "Winter"));
+        COLORS.put("hot", trc("strava colour", "Hot"));
+        COLORS.put("blue", trc("strava colour", "Blue"));
+        COLORS.put("purple", trc("strava colour", "Purple"));
+        COLORS.put("gray", trc("strava colour", "Gray"));
+        COLORS.put("bluered", trc("strava colour", "Blue-red"));
     }
 
     /** Last result of {@link #checkAccessAsync()}: HTTP status, or -1 for a network error, 0 if never checked. */
@@ -89,7 +91,7 @@ public class StravaHeatmapPlugin extends Plugin {
             }
             new Notification(updated > 0
                     ? tr("Strava heatmap: login refreshed, reloading the heatmap.")
-                    : tr("Strava heatmap: login received. Add the heatmap from the Imagery menu."))
+                    : tr("Strava heatmap: login received. Add the heatmap from the {0} menu.", tr("Imagery")))
                     .setIcon(JOptionPane.INFORMATION_MESSAGE).show();
         }));
         MainApplication.getMenu().imageryMenu.add(buildMenu());
@@ -115,7 +117,7 @@ public class StravaHeatmapPlugin extends Plugin {
             }));
         }
         menu.addSeparator();
-        JMenu colors = new JMenu(tr("Colour"));
+        JMenu colors = new JMenu(trc("strava menu", "Colour"));
         ButtonGroup group = new ButtonGroup();
         String current = Config.getPref().get(PREF_COLOR, "hot");
         for (Map.Entry<String, String> color : COLORS.entrySet()) {

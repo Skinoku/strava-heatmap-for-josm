@@ -1,0 +1,62 @@
+{
+  "extName": {
+    "message": "Strava Heatmap for JOSM"
+  },
+  "extDescription": {
+    "message": "Strava ヒートマップのログイン情報を JOSM の strava-heatmap プラグインへ自動で送信します。Cookie をコピーする必要はありません。"
+  },
+  "permissionText": {
+    "message": "拡張機能が Strava ヒートマップのログイン情報を読み取り、このコンピューターの JOSM と通信することを許可してください。"
+  },
+  "grant": {
+    "message": "アクセスを許可"
+  },
+  "open": {
+    "message": "Strava ヒートマップを開く"
+  },
+  "send": {
+    "message": "今すぐ JOSM へ送信"
+  },
+  "note": {
+    "message": "送信されるのはヒートマップの Cookie だけで、送信先はこのコンピューターの JOSM (127.0.0.1) のみです。Strava はヒートマップからのトレースを OpenStreetMap に対してのみ許可しています。"
+  },
+  "josmOk": {
+    "message": "ログイン情報を渡しました。JOSM の [画像] メニューの [Strava ヒートマップ] からヒートマップを追加してください。"
+  },
+  "josmUnreachable": {
+    "message": "JOSM が見つかりません。JOSM を起動し、[設定] の [リモート制御] を有効にしてください。拡張機能は 1 分ごとに再試行します。"
+  },
+  "josmNoPlugin": {
+    "message": "JOSM は起動していますが、strava-heatmap プラグインがありません。[設定] の [プラグイン] からインストールしてください。"
+  },
+  "josmForbidden": {
+    "message": "JOSM に拒否されました。[設定] の [リモート制御] で「ブラウザー拡張機能から Strava ヒートマップの Cookie を受信」を許可してください。"
+  },
+  "josmError": {
+    "message": "JOSM がエラーを返しました。"
+  },
+  "waiting": {
+    "message": "待機中。"
+  },
+  "loggedInUntil": {
+    "message": "ログイン済み。有効期限: $1"
+  },
+  "loggedIn": {
+    "message": "ログイン済み。"
+  },
+  "loginExpired": {
+    "message": "ログインの有効期限が切れました。Strava ヒートマップを開いて更新してください。"
+  },
+  "notLoggedIn": {
+    "message": "ログインしていません。Strava ヒートマップを開いてログインしてください。"
+  },
+  "checking": {
+    "message": "確認中。"
+  },
+  "needsAccess": {
+    "message": "アクセス許可が必要です。上をご覧ください。"
+  },
+  "waitingLogin": {
+    "message": "Strava のログインを待っています。"
+  }
+}
